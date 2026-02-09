@@ -1,0 +1,85 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    
+}
+body{
+background-image: url(https://media.istockphoto.com/id/1419844586/vector/stem-blue-horizontal-frame-vector-education-bright-illustration.jpg?s=612x612&w=0&k=20&c=-A1eYLYulujNsiM26lkVy7qMT_Hp82N5EtKHSFRmigk=);
+    align-items: center;
+}
+.box{
+    background-color:#405861;
+    color: #666767;
+    margin: 50px auto;
+    padding: 20px 25px 20px 25px;
+    width: fit-content;
+    border-radius: 30px;
+}
+.box:hover{
+    box-shadow: 0 10px 30px rgba(28, 28, 27, 0.65);
+    transition: 0.3s ease;
+}
+
+.box input{
+    background-color:#fff;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+    height: 80px;
+    width: 250px;
+    font-size: 40px;
+    color:#D4D4D2;
+ 
+    text-align: right;
+}
+.innerBox{
+    display: flex;
+    gap: 10px;
+}
+.round{
+    margin-top: 10px;
+    background-color:#505050 ;
+    height: 50px;
+    width: 50px;
+    font-weight: bold;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.3s ease;
+
+}
+.round:hover{
+    background-color: #c9bdbd;
+    color: #17181A;
+
+  box-shadow: 0 10px 30px rgba(19, 19, 18, 0.65);
+}
+.color{
+    background-color: rgb(246, 37, 14);
+    color:#D4D4D2;
+}
+.color:hover{
+    background-color: #b57f7f;
+    color: #17181A;
+}
+.clear{
+    background-color: #D4D4D2;
+    color: #17181A;
+}
+.zero{
+    width: 110px;
+    border-radius: 30px;
+}
+button{
+    border: none;
+    outline: none;
+    color: #D4D4D2;
+    
+}
+button:hover{
+    border: 1px solid #060606;
+}
